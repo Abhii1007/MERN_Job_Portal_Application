@@ -291,7 +291,7 @@ const Profile = (props) => {
                   <Typography variant="body1">
                     Current Resume:{" "}
                     <a
-                      href={`http://localhost:4444${profileDetails.resume}`}
+                      href={`https://mern-job-portal-application-1.onrender.com${profileDetails.resume}`}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
@@ -315,7 +315,7 @@ const Profile = (props) => {
                   <Typography variant="body1">
                     Current Profile Photo:{" "}
                     <a
-                      href={`http://localhost:4444${profileDetails.profile}`}
+                      href={`https://mern-job-portal-application-1.onrender.com${profileDetails.profile}`}
                       target="_blank"
                       rel="noopener noreferrer"
                     >

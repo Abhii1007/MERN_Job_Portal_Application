@@ -6,15 +6,26 @@ const cors = require("cors");
 const fs = require("fs");
 
 // MongoDB
+// mongoose
+//   .connect("mongodb://localhost:27017/jobPortal", {
+//     useNewUrlParser: true,
+//     useUnifiedTopology: true,
+//     useCreateIndex: true,
+//     useFindAndModify: false,
+//   })
+//   .then((res) => console.log("Connected to DB"))
+//   .catch((err) => console.log(err));
+const dbURI = process.env.MONGO_URI || "mongodb+srv://abhisalunkhe0709_db_user:osTbbe6QUMeZN6B6@cluster0.uihjl49.mongodb.net/jobPortal";
+
 mongoose
-  .connect("mongodb://localhost:27017/jobPortal", {
+  .connect(dbURI, {
     useNewUrlParser: true,
     useUnifiedTopology: true,
     useCreateIndex: true,
     useFindAndModify: false,
   })
   .then((res) => console.log("Connected to DB"))
-  .catch((err) => console.log(err));
+  .catch((err) => console.log("DB Connection Error: ", err));
 
 // initialising directories
 if (!fs.existsSync("./public")) {

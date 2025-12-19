@@ -1,4 +1,4 @@
-const server = 'http://localhost:4444';
+const server = 'https://mern-job-portal-application-1.onrender.com';
 
 const apiList = {
   login: `${server}/auth/login`,

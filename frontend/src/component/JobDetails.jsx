@@ -151,7 +151,7 @@ const JobDetails = (props) => {
               <Grid item xs={12} md={3}>
                 {job.logo && (
                   <img
-                    src={`${import.meta.env.VITE_SERVER_URL || "http://localhost:4444"}${job.logo}`}
+                    src={`${import.meta.env.VITE_SERVER_URL || "https://mern-job-portal-application-1.onrender.com"}${job.logo}`}
                     alt="Company Logo"
                     style={{ width: "100%", height: "auto", maxHeight: "200px", objectFit: "contain" }}
                   />

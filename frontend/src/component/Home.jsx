@@ -154,7 +154,7 @@ const JobTile = (props) => {
           {job.logo && (
             <div className={classes.logoContainer}>
               <img
-                src={`${import.meta.env.VITE_SERVER_URL || "http://localhost:4444"}${job.logo}`}
+                src={`${import.meta.env.VITE_SERVER_URL || "https://mern-job-portal-application-1.onrender.com"}${job.logo}`}
                 alt="Company Logo"
                 className={classes.logoImage}
               />

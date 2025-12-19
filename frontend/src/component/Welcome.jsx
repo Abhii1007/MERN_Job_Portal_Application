@@ -12,7 +12,7 @@ const Welcome = (props) => {
     if (isAuth()) {
       if (userType() === "recruiter") {
         // Fetch recruiter's jobs
-        axios.get("http://localhost:4444/api/jobs", {
+        axios.get("https://mern-job-portal-application-1.onrender.com/api/jobs", {
           headers: {
             Authorization: `Bearer ${localStorage.getItem("token")}`,
           },
@@ -23,7 +23,7 @@ const Welcome = (props) => {
         });
       } else {
         // Fetch applicant's applications
-        axios.get("http://localhost:4444/api/applications", {
+        axios.get("https://mern-job-portal-application-1.onrender.com/api/applications", {
           headers: {
             Authorization: `Bearer ${localStorage.getItem("token")}`,
           },
